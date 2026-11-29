@@ -211,7 +211,7 @@ h1, h2, h3 {
 
 .rodape{
     margin-top: 120px;
-    background: var(--tinta);
+    background-color: var(--tinta);
     color: var(--concreto);
     padding-block: 56px;
 }
